@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="Mohamed El Amine Boutiba — Network Security · FortiGate · Wazuh SIEM · SOC" width="100%" />
+  <img src="./assets/banner.jpg" alt="Mohamed El Amine Boutiba — Network Security · FortiGate · Wazuh SIEM · SOC" width="100%" />
 
   <br /><br />
 
